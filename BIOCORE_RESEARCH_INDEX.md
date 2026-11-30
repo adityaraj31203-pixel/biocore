@@ -39,8 +39,30 @@ Central archive folder: `BIOCORE` (Google Drive) with the recommended subfolder 
 
 Exact file-to-location mapping: see `docs/milestone-01-completion-report.md`.
 
+## Milestone 02 — Protein Sequence Analysis & 3D Visualization (RESEARCH & ARCHITECTURE PHASE)
+
+Status: **research and architecture only — implementation NOT started, pending user approval of the architecture.** Completed: 2026-11-30.
+
+### Repository research documents (committed on the feature branch; not yet approved for implementation)
+
+| Category | File | Status |
+|---|---|---|
+| Repository Audit | `docs/milestone-02-repository-audit.md` | Complete |
+| Scientific Research and Literature Review | `docs/milestone-02-literature-review.md` | Complete |
+| Amino-acid composition / Molecular-weight / Sequence statistics methodology | `docs/milestone-02-sequence-analysis-methodology.md` | Complete — for approval |
+| DSSP/mkdssp secondary-structure methodology | `docs/milestone-02-secondary-structure-dssp-methodology.md` | Complete — for approval |
+| Mol\* vs NGL Viewer comparison | `docs/milestone-02-visualization-molstar-vs-ngl.md` | Complete — for approval |
+| Testing, Validation and Verification Reports (plan) | `docs/milestone-02-validation-and-testing-plan.md` | Complete — for approval |
+| Dependency and Environment Analysis | `docs/milestone-02-dependency-environment-analysis.md` | Complete — for approval |
+| Technical Architecture and Design Decisions | `docs/milestone-02-implementation-architecture.md` | **PROPOSED — awaiting user approval** |
+
+### Approval gate
+
+Implementation will begin only after the user reviews and approves `docs/milestone-02-implementation-architecture.md`.
+
 ## Change history
 
 | Date | Milestone | Action |
 |---|---|---|
-| 2026-11-30 | 01 | Import pack inspected, audited, integrated; bug in `requirements.txt` fixed; analysis executed and independently verified; documentation archive established |
+| 2026-11-30 | 01 | Import pack inspected, audited, integrated; bug in `requirements.txt` fixed; analysis executed and independently verified; documentation archive established; PR #2 opened |
+| 2026-11-30 | 02 | Research and architecture phase completed: repository audit, literature review, methodology documents (composition, molecular weight, sequence statistics, DSSP/mkdssp, visualization comparison), validation plan, dependency analysis, and implementation architecture — committed for user review; implementation not started |
