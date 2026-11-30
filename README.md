@@ -51,5 +51,20 @@ See `docs/scientific-method.md`.
 3. Evaluate molecular-system preparation and GROMACS feasibility on supported hardware.
 4. Short, validated molecular-dynamics workflow on a suitable environment.
 
+## Documentation
+
+Milestone 01 documentation is organized by category in `docs/`, with a central index at `BIOCORE_RESEARCH_INDEX.md`:
+
+- `docs/scientific-method.md` — methodology and limitations
+- `docs/research-and-literature-review.md` — research and literature review
+- `docs/architecture-and-design.md` — technical architecture
+- `docs/implementation-notes.md` — implementation documentation
+- `docs/experimental-results.md` — experimental results and data
+- `docs/testing-validation-verification.md` — testing and verification reports
+- `docs/errors-limitations-troubleshooting.md` — errors and limitations
+- `docs/references-citations.md` — references and citations
+- `docs/milestone-01-completion-report.md` — milestone completion report
+- `docs/future-roadmap.md` — future improvements and research recommendations
+
 ## License
 No license is included. Do not assume unrestricted reuse until a license is selected.
