@@ -50,8 +50,31 @@ Static analysis only; no molecular dynamics. B-factor is crystallographic metada
 
 ## Google Drive documentation locations
 
-Central archive folder: **`BIOCORE`**. Milestone documents are stored under the recommended structure (e.g. `08_MILESTONE_REPORTS/`, `06_TESTING_AND_VALIDATION/`, `01_SCIENTIFIC_RESEARCH/`, `05_EXPERIMENTS_AND_ANALYSIS/`, `02_LITERATURE_AND_REFERENCES/`, `03_TECHNICAL_ARCHITECTURE/`, `04_SOURCE_CODE_DOCUMENTATION/`, `07_RESEARCH_REPORTS/`, `10_ERRORS_AND_TROUBLESHOOTING/`, `11_FUTURE_ROADMAP/`); the central `BIOCORE_RESEARCH_INDEX.md` is stored at the archive root and updated with this milestone.
+Central archive folder: **`BIOCORE`** (Google Drive), with the recommended `00_PROJECT_OVERVIEW` … `11_FUTURE_ROADMAP` subfolder structure.
+
+**Upload status — explicitly classified (as of 2026-11-30, each upload verified individually, no duplicates):**
+
+**A. Uploaded and verified in Google Drive (12 of 12):**
+
+| File | Drive location |
+|---|---|
+| `BIOCORE_RESEARCH_INDEX.md` | `BIOCORE/` (root) |
+| `README.md` | `00_PROJECT_OVERVIEW/` |
+| `Milestone-01-Research-and-Literature-Review.md` | `01_SCIENTIFIC_RESEARCH/` |
+| `Milestone-01-References-Citations.md` | `02_LITERATURE_AND_REFERENCES/` |
+| `Milestone-01-Architecture-and-Design.md` | `03_TECHNICAL_ARCHITECTURE/` |
+| `Milestone-01-Implementation-Notes.md` | `04_SOURCE_CODE_DOCUMENTATION/` |
+| `Milestone-01-Experimental-Results.md` | `05_EXPERIMENTS_AND_ANALYSIS/` |
+| `Milestone-01-Testing-Validation-Verification.md` | `06_TESTING_AND_VALIDATION/` |
+| `Milestone-01-Scientific-Method.md` | `07_RESEARCH_REPORTS/` |
+| `Milestone-01-Completion-Report.md` | `08_MILESTONE_REPORTS/` |
+| `Milestone-01-Errors-Limitations-Troubleshooting.md` | `10_ERRORS_AND_TROUBLESHOOTING/` |
+| `BIOCORE-Future-Roadmap.md` | `11_FUTURE_ROADMAP/` |
+
+**B. Committed to GitHub but not uploaded to Drive:** none remaining.
+
+**C. Awaiting upload due to rate limits:** none remaining. (An earlier batch of three uploads was blocked by a Google Drive upload rate limit; all three were retried successfully and verified after the limit reset.)
 
 ## Verdict
 
-**Milestone 01 is complete, verified, and documented.** No scientific defects remain; the only outstanding item is exercising the official RCSB download path in an unrestricted network environment.
+**Milestone 01 is complete, verified, and documented.** No scientific defects were identified within the executed validation scope. The official RCSB download path remains unverified in the restricted development environment.

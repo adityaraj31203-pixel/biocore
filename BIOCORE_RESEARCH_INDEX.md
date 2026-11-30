@@ -29,7 +29,15 @@ Completed: 2026-11-30 · Branch: `arena/e109602e-biocore` · Merge PR #1 into `m
 
 ### Google Drive archive
 
-Central archive folder: `BIOCORE` (Google Drive). Milestone documents saved under the recommended subfolder structure; see `docs/milestone-01-completion-report.md` for exact locations.
+Central archive folder: `BIOCORE` (Google Drive) with the recommended subfolder structure.
+
+**Upload status — explicitly classified (as of 2026-11-30):**
+
+- **Uploaded and verified in Google Drive:** all 12 Milestone 01 documents (research index at the root; each document in its matching category subfolder). Each upload was verified individually after upload; no duplicates exist.
+- **Committed to GitHub but not uploaded to Drive:** none remaining.
+- **Awaiting upload due to rate limits:** none remaining. (Three uploads were initially blocked by a Drive upload rate limit and were successfully retried and verified afterwards.)
+
+Exact file-to-location mapping: see `docs/milestone-01-completion-report.md`.
 
 ## Change history
 
